@@ -7,11 +7,11 @@ Maintainer: hyperv-for-linux maintainers <noreply@example.invalid>
 Depends: systemd
 Recommends: linux-image-hyperv
 Filename: pool/main/h/hyperv/hyperv_1.0.1-5.azl3.~ms1_amd64.deb
-Size: 2664700
-MD5sum: 32db2b093b4c37204ac7d7a3a54c9fe7
-SHA1: 46dd1d25e623d9c80e3f3d3805132988db66acb6
-SHA256: 7e3e8af6448d66186163e71d21ddb444717b160049893ec04ef39ce88ec82fe5
-SHA512: 648a2ca2d1d749898a188bc01283737830a8e7eefb5f666bd9a25f0cc9d974c7b13207daf948941394f95d2964d73fa3c5e6a8d4e52c1718be67000693b3d51c
+Size: 2664706
+MD5sum: a06037b20d94562cb05c8b4065347118
+SHA1: c4862c44238717617d1bb945bacdc5d2fa280de4
+SHA256: 939c5915b708a49439ae1929d3d2ad9794b2f8111f7b122173e64472edd9b37b
+SHA512: 5da8fe7f769544c7cbd0515fe121cca0b57a5682801274685b43e0fdeffa1aaac749b9c43bdd703931a5a3042663013a83d3cba4cf41e9dc45ae32132aa6d4d6
 Description: Microsoft Hypervisor for Linux (repackaged from Azure Linux non-oss)
  Ships the Microsoft Hypervisor loader, supporting payload, and
  firmware blobs, repackaged from packages.microsoft.com/azurelinux/
